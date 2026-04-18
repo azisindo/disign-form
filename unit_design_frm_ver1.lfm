@@ -1,0 +1,294 @@
+object Form1: TForm1
+  Left = 768
+  Height = 448
+  Top = 30
+  Width = 1009
+  Caption = 'Form1'
+  ClientHeight = 448
+  ClientWidth = 1009
+  Position = poScreenCenter
+  LCLVersion = '4.99.0.0'
+  WindowState = wsMaximized
+  object pnl_global: TPanel
+    AnchorSideRight.Side = asrBottom
+    Left = 0
+    Height = 448
+    Top = 0
+    Width = 1009
+    Align = alClient
+    BevelOuter = bvNone
+    ClientHeight = 448
+    ClientWidth = 1009
+    Color = clCream
+    ParentBackground = False
+    ParentColor = False
+    TabOrder = 0
+    object pnl_header: TPanel
+      AnchorSideLeft.Control = pnl_global
+      AnchorSideTop.Control = pnl_global
+      AnchorSideRight.Control = pnl_global
+      AnchorSideBottom.Control = pnl_global
+      Left = 4
+      Height = 204
+      Top = 4
+      Width = 1001
+      Align = alTop
+      BorderSpacing.Left = 4
+      BorderSpacing.Top = 4
+      BorderSpacing.Right = 4
+      BorderSpacing.Bottom = 4
+      Caption = 'h'
+      ClientHeight = 204
+      ClientWidth = 1001
+      Color = clSilver
+      ParentBackground = False
+      ParentColor = False
+      TabOrder = 0
+      object lbl2: TLabel
+        AnchorSideLeft.Control = pnl_header
+        AnchorSideTop.Control = pnl_header
+        Left = 8
+        Height = 18
+        Top = 8
+        Width = 91
+        BorderSpacing.Around = 7
+        Caption = 'kode barang'
+      end
+      object Edit1: TEdit
+        AnchorSideTop.Control = pnl_header
+        Left = 168
+        Height = 29
+        Top = 8
+        Width = 300
+        Anchors = [akTop, akLeft, akRight]
+        BorderSpacing.Around = 7
+        TabOrder = 0
+        Text = 'ed_Kode_brg'
+      end
+      object Edit2: TEdit
+        AnchorSideTop.Control = pnl_header
+        Left = 480
+        Height = 29
+        Top = 8
+        Width = 308
+        Anchors = [akTop, akRight]
+        BorderSpacing.Around = 7
+        TabOrder = 1
+        Text = 'Edit2'
+      end
+      object Edit3: TEdit
+        AnchorSideTop.Control = pnl_header
+        AnchorSideRight.Control = pnl_header
+        AnchorSideRight.Side = asrBottom
+        Left = 805
+        Height = 29
+        Top = 8
+        Width = 185
+        Anchors = [akTop, akRight]
+        BorderSpacing.Right = 3
+        BorderSpacing.Around = 7
+        TabOrder = 2
+        Text = 'Edit3'
+      end
+      object Edit4: TEdit
+        AnchorSideTop.Control = Edit1
+        AnchorSideTop.Side = asrBottom
+        AnchorSideRight.Control = pnl_header
+        AnchorSideRight.Side = asrBottom
+        Left = 168
+        Height = 29
+        Top = 44
+        Width = 822
+        Anchors = [akTop, akLeft, akRight]
+        BorderSpacing.Right = 3
+        BorderSpacing.Around = 7
+        TabOrder = 3
+        Text = 'Edit4'
+      end
+      object lbl_03: TLabel
+        AnchorSideLeft.Control = pnl_header
+        AnchorSideTop.Control = Edit4
+        Left = 8
+        Height = 18
+        Top = 51
+        Width = 138
+        BorderSpacing.Around = 7
+        Caption = 'Alamat Pengiriman'
+      end
+      object Edit5: TEdit
+        AnchorSideTop.Control = Edit4
+        AnchorSideTop.Side = asrBottom
+        Left = 168
+        Height = 29
+        Top = 80
+        Width = 248
+        BorderSpacing.Around = 7
+        TabOrder = 4
+        Text = 'Edit5'
+      end
+      object lbl5: TLabel
+        AnchorSideLeft.Control = pnl_header
+        AnchorSideTop.Control = Edit5
+        Left = 8
+        Height = 18
+        Top = 87
+        Width = 37
+        BorderSpacing.Around = 7
+        Caption = 'edit5'
+      end
+      object Edit6: TEdit
+        AnchorSideTop.Control = Edit4
+        AnchorSideTop.Side = asrBottom
+        Left = 424
+        Height = 29
+        Top = 80
+        Width = 232
+        BorderSpacing.Around = 7
+        TabOrder = 5
+        Text = 'Edit6'
+      end
+      object Edit7: TEdit
+        AnchorSideTop.Control = Edit4
+        AnchorSideTop.Side = asrBottom
+        AnchorSideRight.Control = pnl_header
+        AnchorSideRight.Side = asrBottom
+        Left = 720
+        Height = 29
+        Top = 80
+        Width = 270
+        Anchors = [akTop, akLeft, akRight]
+        BorderSpacing.Right = 3
+        BorderSpacing.Around = 7
+        TabOrder = 6
+        Text = 'Edit7'
+      end
+      object lbl7: TLabel
+        AnchorSideTop.Control = Edit7
+        Left = 664
+        Height = 18
+        Top = 87
+        Width = 49
+        Anchors = [akTop, akLeft, akRight]
+        BorderSpacing.Around = 7
+        Caption = 'label 7'
+      end
+      object lbl8: TLabel
+        AnchorSideLeft.Control = pnl_header
+        AnchorSideTop.Control = Edit8
+        Left = 8
+        Height = 18
+        Top = 123
+        Width = 49
+        BorderSpacing.Around = 7
+        Caption = 'label 8'
+      end
+      object Edit8: TEdit
+        AnchorSideTop.Control = Edit5
+        AnchorSideTop.Side = asrBottom
+        Left = 168
+        Height = 29
+        Top = 116
+        Width = 248
+        BorderSpacing.Around = 7
+        TabOrder = 7
+        Text = 'Edit8'
+      end
+      object ed9: TLabel
+        AnchorSideTop.Control = Edit9
+        Left = 424
+        Height = 18
+        Top = 123
+        Width = 57
+        BorderSpacing.Around = 7
+        Caption = 'editor 9'
+      end
+      object Edit9: TEdit
+        AnchorSideTop.Control = Edit5
+        AnchorSideTop.Side = asrBottom
+        Left = 492
+        Height = 29
+        Top = 116
+        Width = 280
+        Anchors = [akTop, akLeft, akRight]
+        BorderSpacing.Around = 7
+        TabOrder = 8
+        Text = 'Edit9'
+      end
+      object label10: TLabel
+        AnchorSideLeft.Side = asrBottom
+        AnchorSideTop.Control = Edit10
+        Left = 792
+        Height = 18
+        Top = 123
+        Width = 57
+        Anchors = [akTop, akRight]
+        BorderSpacing.Around = 7
+        Caption = 'Label10'
+      end
+      object Edit10: TEdit
+        AnchorSideTop.Control = Edit5
+        AnchorSideTop.Side = asrBottom
+        AnchorSideRight.Control = pnl_header
+        AnchorSideRight.Side = asrBottom
+        Left = 860
+        Height = 29
+        Top = 116
+        Width = 130
+        Anchors = [akTop, akRight]
+        BorderSpacing.Right = 3
+        BorderSpacing.Around = 7
+        TabOrder = 9
+        Text = 'Edit10'
+      end
+    end
+    object pnl_button: TPanel
+      Left = 7
+      Height = 48
+      Top = 393
+      Width = 995
+      Align = alBottom
+      Anchors = []
+      BorderSpacing.Around = 7
+      Caption = 'p'
+      ClientHeight = 48
+      ClientWidth = 995
+      Color = clForm
+      ParentBackground = False
+      ParentColor = False
+      TabOrder = 1
+      object Button1: TButton
+        AnchorSideTop.Control = pnl_button
+        Left = 876
+        Height = 25
+        Top = 8
+        Width = 61
+        Anchors = [akTop, akRight]
+        BorderSpacing.Around = 7
+        Caption = 'Button1'
+        TabOrder = 0
+      end
+      object Button2: TButton
+        AnchorSideTop.Control = pnl_button
+        Left = 776
+        Height = 25
+        Top = 8
+        Width = 61
+        Anchors = [akTop, akRight]
+        BorderSpacing.Around = 7
+        Caption = 'Button2'
+        TabOrder = 1
+      end
+      object Button3: TButton
+        AnchorSideTop.Control = pnl_button
+        Left = 668
+        Height = 25
+        Top = 8
+        Width = 75
+        Anchors = [akTop, akRight]
+        BorderSpacing.Around = 7
+        Caption = 'Button3'
+        TabOrder = 2
+      end
+    end
+  end
+end
